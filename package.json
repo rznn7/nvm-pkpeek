@@ -1,6 +1,6 @@
 {
 	"name": "nvm-pkpeek",
-	"version": "0.2.1",
+	"version": "0.2.2",
 	"description": "Know your globally installed node packages",
 	"main": "index.js",
 	"type": "module",
